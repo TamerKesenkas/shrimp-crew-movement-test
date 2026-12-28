@@ -1,16 +1,18 @@
 # Shrimp Crew movement test
 
-A small test program: walk, jump and steer on a moving raft with up to 4 players on the same home network. For Linux, 64-bit.
+A small test program: little shrimps sail a raft, push each other and swim, with up to 4 players on the same home network. For Linux, 64-bit.
 
 ## Start
 
-1. Download [movement-test-3-linux.zip](https://github.com/TamerKesenkas/shrimp-crew-movement-test/raw/main/movement-test-3-linux.zip) (30 MB) and unzip it.
+1. Download [movement-test-linux.zip](https://github.com/TamerKesenkas/shrimp-crew-movement-test/raw/main/movement-test-linux.zip) (30 MB) and unzip it.
 2. Run `movement-test.x86_64`. If it doesn't start, open a terminal in that folder and run:
 
    ```sh
    chmod +x movement-test.x86_64
    ./movement-test.x86_64
    ```
+
+You only need to download this once. At start, the program looks here for a newer version and gets it by itself. Keep its two files in one folder.
 
 ## Play together
 
@@ -25,7 +27,9 @@ A small test program: walk, jump and steer on a moving raft with up to 4 players
 | W A S D, mouse, Space | Walk, look, jump |
 | E | Take or leave the helm, at the oar at the back |
 | At the helm | A / D steer, W / S open and close the sail |
-| V | First person or behind you |
+| Space or E in the water | Climb aboard, next to the raft |
+| V | First or third person |
+| 6 / 7 | Narrower / wider field of view |
 | Esc | Free the mouse, Esc again opens the menu |
 
 Made with [Godot Engine](https://godotengine.org), see `GODOT-LICENSE.txt`.
