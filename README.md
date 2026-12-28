@@ -27,6 +27,8 @@ You only need to download this once. At start, the program looks here for a newe
 | W A S D, mouse, Space | Walk, look, jump |
 | E | Take or leave the helm, at the oar at the back |
 | At the helm | A / D steer, W / S open and close the sail |
+| Left mouse button | Throw a coconut to the + on screen (not at the helm) |
+| F | Hold a leaf like a sword, or put it away |
 | Space or E in the water | Climb aboard, next to the raft |
 | E / Q at a palm tree | Pick a coconut / a leaf |
 | V | First or third person |
