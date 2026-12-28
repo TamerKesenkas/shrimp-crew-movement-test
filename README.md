@@ -27,15 +27,15 @@ You only need to download this once. At start, the program looks here for a newe
 | W A S D, mouse, Space | Walk, look, jump |
 | E | Take or leave the helm, at the oar at the back |
 | At the helm | A / D steer, W / S open and close the sail |
-| Left mouse button | Throw a coconut to the + on screen (not at the helm) |
-| F | Hold a leaf like a sword, or put it away |
-| Right mouse button | Swing the leaf. It pushes whoever is in front a little |
+| E next to a coconut half | Pick it up |
+| 1 to 6, mouse wheel | Take a slot of the inventory in your claw. The same number again puts it away |
+| Left mouse button | Use what is in your claw: throw a coconut to the +, eat a coconut half, swing a leaf. A swing pushes whoever is in front a little |
 | H | Hide or show the help |
 | F3 | Show or hide the frames per second (FPS) |
 | Space or E in the water | Climb aboard, next to the raft |
 | E / Q at a palm tree | Pick a coconut / a leaf |
 | V | First or third person |
-| 6 / 7 | Narrower / wider field of view |
+| F1 / F2 | Narrower / wider field of view |
 | Esc | Free the mouse, Esc again opens the menu |
 
 Made with [Godot Engine](https://godotengine.org), see `GODOT-LICENSE.txt`.
