@@ -29,6 +29,9 @@ You only need to download this once. At start, the program looks here for a newe
 | At the helm | A / D steer, W / S open and close the sail |
 | Left mouse button | Throw a coconut to the + on screen (not at the helm) |
 | F | Hold a leaf like a sword, or put it away |
+| Right mouse button | Swing the leaf. It pushes whoever is in front a little |
+| H | Hide or show the help |
+| F3 | Show or hide the frames per second (FPS) |
 | Space or E in the water | Climb aboard, next to the raft |
 | E / Q at a palm tree | Pick a coconut / a leaf |
 | V | First or third person |
