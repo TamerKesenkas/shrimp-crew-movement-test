@@ -28,6 +28,7 @@ You only need to download this once. At start, the program looks here for a newe
 | E | Take or leave the helm, at the oar at the back |
 | At the helm | A / D steer, W / S open and close the sail |
 | Space or E in the water | Climb aboard, next to the raft |
+| E / Q at a palm tree | Pick a coconut / a leaf |
 | V | First or third person |
 | 6 / 7 | Narrower / wider field of view |
 | Esc | Free the mouse, Esc again opens the menu |
