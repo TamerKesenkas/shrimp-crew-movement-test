@@ -28,7 +28,8 @@ You only need to download this once. At start, the program looks here for a newe
 | E | Take or leave the helm, at the oar at the back |
 | At the helm | A / D steer, W / S open and close the sail |
 | E next to a coconut half | Pick it up |
-| 1 to 6, mouse wheel | Take a slot of the inventory in your claw. The same number again puts it away |
+| 1 to 4, mouse wheel | Take a slot of the inventory in your claw. The same number again puts it away. With a backpack there are 6 slots |
+| C | Open or close crafting |
 | Left mouse button | Use what is in your claw: throw a coconut to the +, eat a coconut half, swing a leaf. A swing pushes whoever is in front a little |
 | H | Hide or show the help |
 | F3 | Show or hide the frames per second (FPS) |
