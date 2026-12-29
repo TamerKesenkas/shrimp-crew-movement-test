@@ -1,6 +1,6 @@
 # My Little Shrimp Crew: prototype
 
-An early version of a game: little shrimps sail a raft, push each other and swim, with up to 4 players on the same home network. For Linux, 64-bit.
+An early version of a game: little shrimps start with nothing on an island, collect and craft, sail a raft, push each other and swim, with up to 4 players on the same home network. For Linux, 64-bit.
 
 ## Start
 
@@ -13,6 +13,10 @@ An early version of a game: little shrimps sail a raft, push each other and swim
    ```
 
 You only need to download this once. At start, the program looks here for a newer version and gets it by itself. Keep its two files in one folder.
+
+## Normal or testing
+
+A normal game starts with nothing. There is no way to build a raft yet, that comes next. With **Testing** checked in the menu, there is a raft, and the crafting screen (C) gives every thing for free. In a game with friends, the host's choice counts.
 
 ## Play together
 
@@ -27,15 +31,16 @@ You only need to download this once. At start, the program looks here for a newe
 | W A S D, mouse, Space | Walk, look, jump |
 | E | Take or leave the helm, at the oar at the back |
 | At the helm | A / D steer, W / S open and close the sail |
-| E next to a coconut half | Pick it up |
+| E next to something on the ground | Pick it up |
+| E at a palm tree | Shake it, so that a leaf or a coconut falls down. Hold E to go on |
+| G | Put down what is in your claw |
 | 1 to 4, mouse wheel | Take a slot of the inventory in your claw. The same number again puts it away. With a backpack there are 6 slots |
 | C | Open or close crafting |
-| Left mouse button | Use what is in your claw: throw a coconut to the +, eat a coconut half, swing a leaf. A swing pushes whoever is in front a little |
+| Left mouse button | Use what is in your claw: throw a coconut to the +, eat a coconut half, swing a leaf, knock a stone sharp, cut a tree or a log. Hold it to go on cutting |
 | H | Hide or show the help |
 | F3 | Show or hide the frames per second (FPS) |
 | F10 | Smooth edges: full looks best, fast gives more FPS |
 | Space or E in the water | Climb aboard, next to the raft |
-| E / Q at a palm tree | Pick a coconut / a leaf |
 | V | First or third person |
 | F1 / F2 | Narrower / wider field of view |
 | Esc | Free the mouse, Esc again opens the menu |
