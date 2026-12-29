@@ -1,6 +1,6 @@
-# Shrimp Crew movement test
+# My Little Shrimp Crew: prototype
 
-A small test program: little shrimps sail a raft, push each other and swim, with up to 4 players on the same home network. For Linux, 64-bit.
+An early version of a game: little shrimps sail a raft, push each other and swim, with up to 4 players on the same home network. For Linux, 64-bit.
 
 ## Start
 
@@ -33,6 +33,7 @@ You only need to download this once. At start, the program looks here for a newe
 | Left mouse button | Use what is in your claw: throw a coconut to the +, eat a coconut half, swing a leaf. A swing pushes whoever is in front a little |
 | H | Hide or show the help |
 | F3 | Show or hide the frames per second (FPS) |
+| F10 | Smooth edges: full looks best, fast gives more FPS |
 | Space or E in the water | Climb aboard, next to the raft |
 | E / Q at a palm tree | Pick a coconut / a leaf |
 | V | First or third person |
