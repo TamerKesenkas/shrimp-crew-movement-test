@@ -14,6 +14,8 @@ An early version of a game: little shrimps start with nothing on an island, coll
 
 You only need to download this once. At start, the program looks here for a newer version and gets it by itself. Keep its two files in one folder.
 
+The game is in English and Turkish. Choose the language in the main menu.
+
 ## Normal or testing
 
 A normal game starts with nothing. There is no way to build a raft yet, that comes next. With **Testing** checked in the menu, there is a raft, and the crafting screen (C) gives every thing for free. In a game with friends, the host's choice counts.
