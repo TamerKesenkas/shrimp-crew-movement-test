@@ -28,8 +28,9 @@ A normal game starts with nothing. With **Testing** checked in the menu, there i
 
 Over the internet:
 
-1. The host checks **Friends can join over the internet, with a code**, then clicks **Host for friends** and copies the code at the bottom of the screen.
-2. The others paste it into the field in the menu and click **Join**.
+1. Everyone types the same **crew name** in the menu once. Choose one that strangers wouldn't guess.
+2. One player clicks **Host for friends**.
+3. The others wait a few seconds and click **Join the ... shrimp's game**.
 
 A free public server (foxssake.studio, not ours) connects the players and sees their internet addresses. Everyone needs the same version.
 
