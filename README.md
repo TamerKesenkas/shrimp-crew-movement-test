@@ -1,6 +1,6 @@
 # My Little Shrimp Crew
 
-An early version of a game: little shrimps start with nothing on an island, collect and craft, sail a raft, push each other and swim, with up to 4 players on the same home network. For Linux, 64-bit.
+An early version of a game: little shrimps start with nothing on an island, collect and craft, sail a raft, push each other and swim, with up to 4 players, at home or over the internet. For Linux, 64-bit.
 
 ## Start
 
@@ -25,6 +25,13 @@ A normal game starts with nothing. With **Testing** checked in the menu, there i
 1. Connect all computers to the same home network.
 2. One player clicks **Host for friends**.
 3. The others wait a few seconds and click **Join the game at ...**.
+
+Over the internet:
+
+1. The host checks **Friends can join over the internet, with a code**, then clicks **Host for friends** and copies the code at the bottom of the screen.
+2. The others paste it into the field in the menu and click **Join**.
+
+A free public server (foxssake.studio, not ours) connects the players and sees their internet addresses. Everyone needs the same version.
 
 ## Keys
 
