@@ -1,24 +1,24 @@
-# My Little Shrimp Crew: prototype
+# My Little Shrimp Crew
 
 An early version of a game: little shrimps start with nothing on an island, collect and craft, sail a raft, push each other and swim, with up to 4 players on the same home network. For Linux, 64-bit.
 
 ## Start
 
-1. Download [movement-test-linux.zip](https://github.com/TamerKesenkas/shrimp-crew-movement-test/raw/main/movement-test-linux.zip) (30 MB) and unzip it.
-2. Run `movement-test.x86_64`. If it doesn't start, open a terminal in that folder and run:
+1. Download [My-Little-Shrimp-Crew-0.7.4-linux.zip](https://github.com/TamerKesenkas/shrimp-crew-movement-test/raw/main/My-Little-Shrimp-Crew-0.7.4-linux.zip) (38 MB) and unzip it.
+2. Open the folder `My-Little-Shrimp-Crew` and run `My-Little-Shrimp-Crew.x86_64`. If it doesn't start, open a terminal in that folder and run:
 
    ```sh
-   chmod +x movement-test.x86_64
-   ./movement-test.x86_64
+   chmod +x My-Little-Shrimp-Crew.x86_64
+   ./My-Little-Shrimp-Crew.x86_64
    ```
 
-You only need to download this once. At start, the program looks here for a newer version and gets it by itself. Keep its two files in one folder.
+You only need to download this once. At start, the program looks here for a newer version and gets it by itself. Keep the `.x86_64` and `.pck` files in one folder, and don't rename only one of them. An older copy called `movement-test` keeps updating itself too, with the same settings.
 
 The game is in English and Turkish. Choose the language in the main menu.
 
 ## Normal or testing
 
-A normal game starts with nothing. There is no way to build a raft yet, that comes next. With **Testing** checked in the menu, there is a raft, and the crafting screen (C) gives every thing for free. In a game with friends, the host's choice counts.
+A normal game starts with nothing. With **Testing** checked in the menu, there is a raft, and the crafting screen (C) gives every thing for free. In a game with friends, the host's choice counts.
 
 ## Play together
 
