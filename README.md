@@ -1,8 +1,16 @@
 # My Little Shrimp Crew
 
-An early version of a game: little shrimps start with nothing on an island, collect and craft, sail a raft, push each other and swim, with up to 4 players, at home or over the internet. For Linux, 64-bit.
+An early version of a game: little shrimps start with nothing on an island, collect and craft, sail a raft, push each other and swim, with up to 4 players, at home or over the internet. For Windows and Linux, 64-bit.
 
-## Start
+## Start on Windows
+
+1. Download [My-Little-Shrimp-Crew-0.7.29-windows.zip](https://github.com/TamerKesenkas/shrimp-crew-movement-test/raw/main/My-Little-Shrimp-Crew-0.7.29-windows.zip) (53 MB).
+2. Right-click the zip and choose **Extract All**. Don't start the game from inside the zip.
+3. Open the folder `My-Little-Shrimp-Crew` and start `My-Little-Shrimp-Crew.exe`.
+
+Windows may say "Windows protected your PC", because the program isn't signed. Click **More info**, then **Run anyway**. If Windows asks about the network, allow it for private networks, so that friends at home find each other.
+
+## Start on Linux
 
 1. Download [My-Little-Shrimp-Crew-0.7.4-linux.zip](https://github.com/TamerKesenkas/shrimp-crew-movement-test/raw/main/My-Little-Shrimp-Crew-0.7.4-linux.zip) (38 MB) and unzip it.
 2. Open the folder `My-Little-Shrimp-Crew` and run `My-Little-Shrimp-Crew.x86_64`. If it doesn't start, open a terminal in that folder and run:
@@ -12,7 +20,7 @@ An early version of a game: little shrimps start with nothing on an island, coll
    ./My-Little-Shrimp-Crew.x86_64
    ```
 
-You only need to download this once. At start, the program looks here for a newer version and gets it by itself. Keep the `.x86_64` and `.pck` files in one folder, and don't rename only one of them. An older copy called `movement-test` keeps updating itself too, with the same settings.
+You only need to download this once. At start, the program looks here for a newer version and gets it by itself. Keep the program (`.exe` or `.x86_64`) and the `.pck` file in one folder, and don't rename only one of them. An older copy called `movement-test` keeps updating itself too, with the same settings.
 
 The game is in English and Turkish. Choose the language in the main menu.
 
